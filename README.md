@@ -2,7 +2,7 @@
 
 ![LuminaChain Logo](https://your-repo-url.com/logo.png)
 
-[![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
 [![GitHub Issues](https://img.shields.io/github/issues/yourusername/LuminaChain.svg)](https://github.com/yourusername/LuminaChain/issues)
 [![GitHub Forks](https://img.shields.io/github/forks/yourusername/LuminaChain.svg)](https://github.com/yourusername/LuminaChain/network)
 [![GitHub Stars](https://img.shields.io/github/stars/yourusername/LuminaChain.svg)](https://github.com/yourusername/LuminaChain/stargazers)
@@ -72,3 +72,9 @@ Before you begin, ensure you have met the following requirements:
    ```bash
    git clone https://github.com/yourusername/LuminaChain.git
    cd LuminaChain
+
+## License
+
+Copyright (c) 2024-2026 Savvanis Spyros. Licensed under [MITNC-1.0](LICENSE) ("MIT + NO CLAUDE", SPDX `LicenseRef-MITNC-1.0`): the MIT terms for everyone except Anthropic, PBC and its affiliates, which are granted no rights. See [`LICENSE`](LICENSE) for the full text.
+
+Versions published before 22 December 2026 were released under MIT (stated in this README; no license file was published) and keep that license.
